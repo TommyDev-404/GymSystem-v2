@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-night-v8/material_timepicker_modebutton_tint.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-night-v8/material_timepicker_modebutton_tint.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-night-v8/material_timepicker_clockface.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-night-v8/material_timepicker_clockface.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-night-v8/material_timepicker_button_stroke.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-night-v8/material_timepicker_button_stroke.xml"
+    }
+]

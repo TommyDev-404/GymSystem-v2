@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_dark_highlighted_text.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_dark_highlighted_text.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral4.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral4.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral94.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral94.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_highlighted_text.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_highlighted_text.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_dark_default_color_secondary_text.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_dark_default_color_secondary_text.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral24.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral24.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral98.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral98.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral92.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral92.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_dark_default_color_primary_text.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_dark_default_color_primary_text.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_dark_hint_foreground.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_dark_hint_foreground.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_primary_text_disable_only.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral6.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral6.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_hint_foreground.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_hint_foreground.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral87.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral87.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral96.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral96.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral12.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral12.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_dark_primary_text_disable_only.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_dark_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_default_color_secondary_text.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_default_color_secondary_text.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral17.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral17.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_dynamic_default_color_primary_text.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_dynamic_default_color_primary_text.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/color-v31/m3_ref_palette_dynamic_neutral22.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/color-v31/m3_ref_palette_dynamic_neutral22.xml"
+    }
+]

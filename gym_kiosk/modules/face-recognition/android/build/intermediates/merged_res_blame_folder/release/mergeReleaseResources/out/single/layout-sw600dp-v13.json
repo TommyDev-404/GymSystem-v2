@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/layout-sw600dp-v13/mtrl_layout_snackbar.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/layout-sw600dp-v13/mtrl_layout_snackbar.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/layout-sw600dp-v13/design_layout_snackbar.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/layout-sw600dp-v13/design_layout_snackbar.xml"
+    }
+]

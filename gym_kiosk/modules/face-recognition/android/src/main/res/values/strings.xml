@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="msg_engine_failed">Failed to initialize the face engine</string>
+    <string name="msg_no_front_camera">No front camera available on this device</string>
+    <string name="msg_camera_unavailable">Camera is unavailable</string>
+
+    <string name="capture_move_closer">Move closer</string>
+
+    <string name="recognition_empty_library">No faces are enrolled for the current model.</string>
+    <string name="recognition_library_empty_result">The face library is empty</string>
+    <string name="recognition_searching">Searching...</string>
+    <string name="recognition_match_found">Match found!</string>
+    <string name="recognition_no_match">No matching identity</string>
+    <string name="recognition_result_name_unknown">Unknown</string>
+    <string name="recognition_no_confidence">No candidate exceeded the search threshold</string>
+
+    <string name="recognition_video_no_face">Place a face in the camera</string>
+    <string name="recognition_video_hold_still">Hold still for recognition</string>
+    <string name="recognition_video_first_face_hint">Only the first tracked face is identified after it stays stable for about 1 second.</string>
+
+</resources>

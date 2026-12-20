@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_linear.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_linear.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_standard.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_standard.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_emphasized_accelerate.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_emphasized_accelerate.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/mtrl_fast_out_slow_in.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/mtrl_fast_out_slow_in.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/mtrl_linear_out_slow_in.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/mtrl_linear_out_slow_in.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_emphasized_decelerate.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_emphasized_decelerate.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_standard_accelerate.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_standard_accelerate.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_standard_decelerate.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_standard_decelerate.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/m3_sys_motion_easing_emphasized.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/m3_sys_motion_easing_emphasized.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/interpolator-v21/mtrl_fast_out_linear_in.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/interpolator-v21/mtrl_fast_out_linear_in.xml"
+    }
+]

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/layout-v26/mtrl_calendar_month.xml",
+        "source": "expo.modules.facerecognition.face-recognition-material-1.10.0-33:/layout-v26/mtrl_calendar_month.xml"
+    },
+    {
+        "merged": "expo.modules.facerecognition.face-recognition-release-48:/layout-v26/abc_screen_toolbar.xml",
+        "source": "expo.modules.facerecognition.face-recognition-appcompat-1.7.1-27:/layout-v26/abc_screen_toolbar.xml"
+    }
+]

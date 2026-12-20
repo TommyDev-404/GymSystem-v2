@@ -1,0 +1,5 @@
+allowBuilds:
+  '@shopify/react-native-skia': true
+permissions:
+  react-native-ease:
+    skills: true
