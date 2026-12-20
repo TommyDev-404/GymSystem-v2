@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Iron Gym",
+    "slug": "iron-gym",
+    "version": "1.0.0",
+    "scheme": "iron-gym",
+    "icon": "./assets/images/icon.png",
+    "android": {
+      "package": "com.rustomg.irongym",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "edf1476a-dbb2-4063-b9c8-2f3c1a40c03e"
+      }
+    },
+    "plugins": [
+      "expo-image",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0B0D10"
+        }
+      ],
+      "expo-font",
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-audio"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.rustomg.jfitness",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "owner": "tommy-personal"
+  }
+}
